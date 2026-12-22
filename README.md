@@ -1,4 +1,4 @@
-# Azure RBAC Access Control
+# Azure RBAC 
 
 **Owner · Virtual Machine Contributor · Reader — scoped to a single VM (FS01) · Terraform + PowerShell**
 
